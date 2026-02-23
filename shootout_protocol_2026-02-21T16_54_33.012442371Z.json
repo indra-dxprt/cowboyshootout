@@ -1,0 +1,232 @@
+{
+  "createdAtIsoUtc" : "2026-02-21T16:54:32.880965429Z",
+  "startingCowboys" : 10,
+  "randomSeedUsed" : null,
+  "startingCowboyId" : 1,
+  "winnerCowboyId" : 4,
+  "shots" : [ {
+    "shotNumber" : 1,
+    "shooterId" : 1,
+    "targetId" : 2,
+    "damage" : 4,
+    "targetHpAfter" : 6,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 10
+  }, {
+    "shotNumber" : 2,
+    "shooterId" : 2,
+    "targetId" : 3,
+    "damage" : 5,
+    "targetHpAfter" : 5,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 10
+  }, {
+    "shotNumber" : 3,
+    "shooterId" : 3,
+    "targetId" : 2,
+    "damage" : 5,
+    "targetHpAfter" : 1,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 10
+  }, {
+    "shotNumber" : 4,
+    "shooterId" : 2,
+    "targetId" : 1,
+    "damage" : 1,
+    "targetHpAfter" : 9,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 10
+  }, {
+    "shotNumber" : 5,
+    "shooterId" : 1,
+    "targetId" : 10,
+    "damage" : 2,
+    "targetHpAfter" : 8,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 10
+  }, {
+    "shotNumber" : 6,
+    "shooterId" : 10,
+    "targetId" : 1,
+    "damage" : 5,
+    "targetHpAfter" : 4,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 10
+  }, {
+    "shotNumber" : 7,
+    "shooterId" : 1,
+    "targetId" : 2,
+    "damage" : 2,
+    "targetHpAfter" : -1,
+    "targetDied" : true,
+    "cowboysLeftAfterShot" : 9
+  }, {
+    "shotNumber" : 8,
+    "shooterId" : 1,
+    "targetId" : 3,
+    "damage" : 4,
+    "targetHpAfter" : 1,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 9
+  }, {
+    "shotNumber" : 9,
+    "shooterId" : 3,
+    "targetId" : 1,
+    "damage" : 3,
+    "targetHpAfter" : 1,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 9
+  }, {
+    "shotNumber" : 10,
+    "shooterId" : 1,
+    "targetId" : 10,
+    "damage" : 4,
+    "targetHpAfter" : 4,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 9
+  }, {
+    "shotNumber" : 11,
+    "shooterId" : 10,
+    "targetId" : 1,
+    "damage" : 3,
+    "targetHpAfter" : -2,
+    "targetDied" : true,
+    "cowboysLeftAfterShot" : 8
+  }, {
+    "shotNumber" : 12,
+    "shooterId" : 10,
+    "targetId" : 3,
+    "damage" : 1,
+    "targetHpAfter" : 0,
+    "targetDied" : true,
+    "cowboysLeftAfterShot" : 7
+  }, {
+    "shotNumber" : 13,
+    "shooterId" : 10,
+    "targetId" : 4,
+    "damage" : 1,
+    "targetHpAfter" : 9,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 7
+  }, {
+    "shotNumber" : 14,
+    "shooterId" : 4,
+    "targetId" : 10,
+    "damage" : 4,
+    "targetHpAfter" : 0,
+    "targetDied" : true,
+    "cowboysLeftAfterShot" : 6
+  }, {
+    "shotNumber" : 15,
+    "shooterId" : 4,
+    "targetId" : 9,
+    "damage" : 3,
+    "targetHpAfter" : 7,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 6
+  }, {
+    "shotNumber" : 16,
+    "shooterId" : 9,
+    "targetId" : 8,
+    "damage" : 5,
+    "targetHpAfter" : 5,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 6
+  }, {
+    "shotNumber" : 17,
+    "shooterId" : 8,
+    "targetId" : 7,
+    "damage" : 5,
+    "targetHpAfter" : 5,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 6
+  }, {
+    "shotNumber" : 18,
+    "shooterId" : 7,
+    "targetId" : 6,
+    "damage" : 5,
+    "targetHpAfter" : 5,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 6
+  }, {
+    "shotNumber" : 19,
+    "shooterId" : 6,
+    "targetId" : 5,
+    "damage" : 4,
+    "targetHpAfter" : 6,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 6
+  }, {
+    "shotNumber" : 20,
+    "shooterId" : 5,
+    "targetId" : 6,
+    "damage" : 5,
+    "targetHpAfter" : 0,
+    "targetDied" : true,
+    "cowboysLeftAfterShot" : 5
+  }, {
+    "shotNumber" : 21,
+    "shooterId" : 5,
+    "targetId" : 7,
+    "damage" : 3,
+    "targetHpAfter" : 2,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 5
+  }, {
+    "shotNumber" : 22,
+    "shooterId" : 7,
+    "targetId" : 8,
+    "damage" : 5,
+    "targetHpAfter" : 0,
+    "targetDied" : true,
+    "cowboysLeftAfterShot" : 4
+  }, {
+    "shotNumber" : 23,
+    "shooterId" : 7,
+    "targetId" : 9,
+    "damage" : 4,
+    "targetHpAfter" : 3,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 4
+  }, {
+    "shotNumber" : 24,
+    "shooterId" : 9,
+    "targetId" : 7,
+    "damage" : 3,
+    "targetHpAfter" : -1,
+    "targetDied" : true,
+    "cowboysLeftAfterShot" : 3
+  }, {
+    "shotNumber" : 25,
+    "shooterId" : 9,
+    "targetId" : 5,
+    "damage" : 5,
+    "targetHpAfter" : 1,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 3
+  }, {
+    "shotNumber" : 26,
+    "shooterId" : 5,
+    "targetId" : 4,
+    "damage" : 5,
+    "targetHpAfter" : 4,
+    "targetDied" : false,
+    "cowboysLeftAfterShot" : 3
+  }, {
+    "shotNumber" : 27,
+    "shooterId" : 4,
+    "targetId" : 5,
+    "damage" : 2,
+    "targetHpAfter" : -1,
+    "targetDied" : true,
+    "cowboysLeftAfterShot" : 2
+  }, {
+    "shotNumber" : 28,
+    "shooterId" : 4,
+    "targetId" : 9,
+    "damage" : 5,
+    "targetHpAfter" : -2,
+    "targetDied" : true,
+    "cowboysLeftAfterShot" : 1
+  } ]
+}
